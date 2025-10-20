@@ -8,7 +8,7 @@ body {
 }
 .container {
   margin: 32px auto;
-  max-width: 200px;
+  max-width: 100px;
   display: grid;
   grid-template-columns: repeat (5, 1fr);
   grid-template-areas:
@@ -23,7 +23,7 @@ body {
   align-items: center;
   justify-content: center;
 
-  gap: 1rem;
+  gap: 0.5rem;
 }
 .calculator-contains {
   box-shadow: 2px 3px 3px 5px #00000054;
