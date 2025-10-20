@@ -1,0 +1,310 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: green;
+}
+.container {
+  margin: 32px auto;
+  max-width: 200px;
+  display: grid;
+  grid-template-columns: repeat (5, 1fr);
+  grid-template-areas:
+    "hd hd hd hd"
+    "he hee heee heeee"
+    "hf hff hfff hffff"
+    "hg hgg hggg hgggg"
+    "ag agg aggg agggg"
+    "bg bgg bggg bgggg"
+    "cg cgg cggg cgggg";
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 1rem;
+}
+.calculator-contains {
+  box-shadow: 2px 3px 3px 5px #00000054;
+  border: 0.5px solid #0000002d;
+  margin: 32px auto;
+  max-width: 500px;
+  background-color: #55d655;
+}
+.header {
+  grid-area: hd;
+
+  padding: 1rem 2rem;
+
+  font-size: 3rem;
+  font-weight: 900;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.315);
+  text-align: right;
+}
+.percent {
+  grid-area: he;
+  justify-content: center;
+  border-radius: 50%;
+
+  padding: 1rem 2rem;
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: white;
+  background-color: black;
+  /* width: 20px; */
+}
+.root {
+  grid-area: hee;
+  justify-content: center;
+  background-color: black;
+  text-align: center;
+  border-radius: 50%;
+  color: white;
+
+  padding: 1rem 2rem;
+  font-size: 1.3rem;
+  font-weight: 900;
+  /* width: 20px; */
+}
+.off {
+  grid-area: heee;
+  justify-content: center;
+  background-color: black;
+  text-align: center;
+
+  /* border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 20px;
+  border-top-right-radius: 12px;
+  border-top-right-radius: 12px; */
+  border-radius: 50%;
+
+  padding: 1rem 2rem;
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: white;
+  /* width: 20px; */
+}
+.on-off {
+  grid-area: heeee;
+  justify-content: center;
+  background-color: black;
+  text-align: center;
+  border-radius: 50%;
+
+  padding: 1rem 2rem;
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: white;
+  /* width: 20px; */
+}
+.seven {
+  grid-area: hf;
+  justify-content: center;
+  border-radius: 50%;
+
+  padding: 1rem 2rem;
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: white;
+  background-color: black;
+  /* width: 20px; */
+}
+.eight {
+  grid-area: hff;
+  justify-content: center;
+  border-radius: 50%;
+
+  padding: 1rem 2rem;
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: white;
+  background-color: black;
+  /* width: 20px; */
+}
+.nine {
+  grid-area: hfff;
+  justify-content: center;
+  text-align: center;
+  border-radius: 50%;
+
+  padding: 1rem 2rem;
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: white;
+  background-color: black;
+  /* width: 20px; */
+}
+.division {
+  grid-area: hffff;
+  justify-content: center;
+  text-align: center;
+  border-radius: 50%;
+
+  padding: 1rem 2rem;
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: white;
+  background-color: black;
+  /* width: 20px; */
+}
+.four {
+  grid-area: hg;
+  justify-content: center;
+  border-radius: 50%;
+
+  padding: 1rem 2rem;
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: white;
+  background-color: black;
+  text-align: center;
+  /* width: 20px; */
+}
+.five {
+  grid-area: hgg;
+  justify-content: center;
+  border-radius: 50%;
+
+  padding: 1rem 2rem;
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: white;
+  background-color: black;
+  text-align: center;
+  /* width: 20px; */
+}
+.six {
+  grid-area: hggg;
+  justify-content: center;
+  border-radius: 50%;
+
+  padding: 1rem 2rem;
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: white;
+  background-color: black;
+  text-align: center;
+  /* width: 20px; */
+}
+.multiply {
+  grid-area: hgggg;
+  justify-content: center;
+  border-radius: 50%;
+
+  padding: 1rem 2rem;
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: white;
+  background-color: black;
+  text-align: center;
+  /* width: 20px; */
+}
+.one {
+  grid-area: ag;
+  justify-content: center;
+  border-radius: 50%;
+
+  padding: 1rem 2rem;
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: white;
+  background-color: black;
+  text-align: center;
+  /* width: 20px; */
+}
+.two {
+  grid-area: agg;
+  justify-content: center;
+  border-radius: 50%;
+
+  padding: 1rem 2rem;
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: white;
+  background-color: black;
+  text-align: center;
+  /* width: 20px; */
+}
+.three {
+  grid-area: aggg;
+  justify-content: center;
+  border-radius: 50%;
+
+  padding: 1rem 2rem;
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: white;
+  background-color: black;
+  text-align: center;
+  /* width: 20px; */
+}
+.minus {
+  grid-area: agggg;
+  justify-content: center;
+  border-radius: 50%;
+
+  padding: 1rem 2rem;
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: white;
+  background-color: black;
+  text-align: center;
+  /* width: 20px; */
+}
+.zero {
+  grid-area: bg;
+  justify-content: center;
+  border-radius: 50%;
+
+  padding: 1rem 2rem;
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: white;
+  background-color: black;
+  text-align: center;
+  /* width: 20px; */
+}
+.decimal {
+  grid-area: bgg;
+  justify-content: center;
+  border-radius: 50%;
+
+  padding: 1rem 2rem;
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: white;
+  background-color: black;
+  text-align: center;
+  /* width: 20px; */
+}
+.equals {
+  grid-area: bggg;
+  justify-content: center;
+  border-radius: 50%;
+
+  padding: 1rem 2rem;
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: white;
+  background-color: black;
+  text-align: center;
+  /* width: 20px; */
+}
+.addition {
+  grid-area: bgggg;
+  justify-content: center;
+  border-radius: 50%;
+
+  padding: 1rem 2rem;
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: white;
+  background-color: black;
+  text-align: center;
+  /* width: 20px; */
+}
+.all:hover {
+  background-color: #00000093;
+}
