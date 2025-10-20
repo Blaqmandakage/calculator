@@ -9,27 +9,29 @@
   <body>
     <div class="calculator-contains">
       <div class="container">
-        <div class="header all">0</div>
-        <div class="percent all">%</div>
-        <div class="root all">:/</div>
-        <div class="off all">off</div>
-        <div class="on-off all">on/c</div>
-        <div class="seven all">7</div>
-        <div class="eight all">8</div>
-        <div class="nine all">9</div>
-        <div class="division all">÷</div>
-        <div class="four all">4</div>
-        <div class="five all">5</div>
-        <div class="six all">6</div>
-        <div class="multiply all">×</div>
-        <div class="one all">1</div>
-        <div class="two all">2</div>
-        <div class="three all">3</div>
-        <div class="minus all">-</div>
-        <div class="zero all">0</div>
-        <div class="decimal all">.</div>
-        <div class="equals all">=</div>
-        <div class="addition all">+</div>
+        <div class="header">
+          <input type="text" class="input js-on-empty" />
+        </div>
+        <div class="percent all js-percent" onclick="catchMe('/100')">%</div>
+        <div class="root all js-root" onclick="catchMe('**')">**</div>
+        <div class="off all js-off" onclick="clearButton()">off</div>
+        <div class="on-off all js-on-off" onclick="clearButton()">on/c</div>
+        <div class="seven all js-seven" onclick="catchMe('7')">7</div>
+        <div class="eight all js-eight" onclick="catchMe('8')">8</div>
+        <div class="nine all js-nine" onclick="catchMe('9')">9</div>
+        <div class="division all js-division" onclick="catchMe('/')">÷</div>
+        <div class="four all js-four" onclick="catchMe('4')">4</div>
+        <div class="five all js-five" onclick="catchMe('5')">5</div>
+        <div class="six all js-six" onclick="catchMe('6')">6</div>
+        <div class="multiply all js-multiply" onclick="catchMe('*')">×</div>
+        <div class="one all js-one" onclick="catchMe('1')">1</div>
+        <div class="two all js-two" onclick="catchMe('2')">2</div>
+        <div class="three all js-three" onclick="catchMe('3')">3</div>
+        <div class="minus all js-minus" onclick="catchMe('-')">-</div>
+        <div class="zero all js-zero" onclick="catchMe('0')">0</div>
+        <div class="decimal all js-decimal" onclick="catchMe('.')">.</div>
+        <div class="equals all js-equals" onclick="equated()">=</div>
+        <div class="addition all js-addition" onclick="catchMe('+')">+</div>
       </div>
     </div>
     <script src="calculator.js"></script>
