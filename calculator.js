@@ -1,3 +1,4 @@
+"use-strict";
 let empty = document.querySelector(".js-on-empty");
 function catchMe(input) {
   empty.value += input;
